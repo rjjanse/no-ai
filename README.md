@@ -64,4 +64,4 @@ I have selected one source per claim, but there are numerous sources delving dee
 
 10. <https://isaiprofitable.com/>
 
-11. [https://medium.com/\@m.alfaro.007/ai-slop-vs-human-slop-a-field-guide-to-the-content-landfill-d1ce43550414](https://medium.com/@m.alfaro.007/ai-slop-vs-human-slop-a-field-guide-to-the-content-landfill-d1ce43550414){.uri}
+11. <https://medium.com/@m.alfaro.007/ai-slop-vs-human-slop-a-field-guide-to-the-content-landfill-d1ce43550414>
